@@ -40,3 +40,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tools\build.ps1
 ```
 
 依赖 .NET Framework 4.8 参考程序集（Windows 10/11 自带运行时）。开发期间本机 .NET SDK 缺失，构建脚本改用 Roslyn `csc.exe`，不依赖 `dotnet` 命令。
+
+## 许可证
+
+[MIT](LICENSE) © 2026 chenglongchang
+
+程序里的「虚拟串口」功能只是调用系统上已安装的 [com0com](https://com0com.sourceforge.net/)（GPL）命令行工具，不打包、不分发其代码，因此本项目仍按 MIT 发布。
+
