@@ -13,6 +13,15 @@
 
 ![主界面](docs/assets/screenshot-main.png)
 
+## 下载
+
+不用编译，直接下现成的 exe（**v1.0，约 130 KB，单文件**）：
+
+- 最新版：[ScaleSimulator.exe](https://github.com/chenglongchang/ScaleSimulator/releases/latest/download/ScaleSimulator.exe)
+- 全部版本：[Releases](https://github.com/chenglongchang/ScaleSimulator/releases)
+
+要求 Windows 10/11（自带 .NET Framework 4.8 运行时）。下载后双击即可，不装任何东西、不写配置文件。
+
 ## 快速开始
 
 1. 双击 `dist\ScaleSimulator.exe`
