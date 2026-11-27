@@ -1,0 +1,19 @@
+# ---- 构建输出（csc / dotnet 都会生成）----
+src/**/bin/
+src/**/obj/
+dist/
+*.exe.config
+*.pdb
+
+# ---- 运行时与测试临时目录（截图、桩程序、自检产物）----
+.runtime/
+
+# ---- 编辑器 / 系统 ----
+.vs/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+
+# ---- 用户本机的设置文件（程序默认不写，勾了「记住」才会出现）----
+ScaleSimulator.settings.json

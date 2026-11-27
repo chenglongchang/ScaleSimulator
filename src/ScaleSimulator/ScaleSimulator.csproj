@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>ScaleSimulator</AssemblyName>
+    <RootNamespace>ScaleSimulator</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Product>电子秤模拟器</Product>
+    <AssemblyTitle>电子秤模拟器</AssemblyTitle>
+    <Company>ScaleSimulator</Company>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <Version>1.0.0</Version>
+    <NeutralLanguage>zh-CN</NeutralLanguage>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <!-- 单文件交付：不产生 .exe.config / .pdb，只留一个 exe -->
+  <Target Name="CleanPublishArtefacts" AfterTargets="Build">
+    <Delete Files="$(TargetDir)$(TargetName).exe.config" ContinueOnError="true" />
+  </Target>
+
+</Project>
